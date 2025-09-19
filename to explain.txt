@@ -1,0 +1,19 @@
+# Working Hours Timer ⏱️
+
+## English
+A simple Python timer for tracking working hours.  
+Enter minutes, watch the countdown, and take a break when time is over.
+
+### How to use
+1. Run the program.
+2. Enter working minutes.
+3. Watch the timer.
+
+## العربية
+مؤقّت بسيط بلغة بايثون لتتبع ساعات العمل.  
+اكتب الدقائق، شاهد العد التنازلي، وخذ استراحة عند انتهاء الوقت.
+
+### طريقة الاستخدام
+1. شغّل البرنامج.
+2. اكتب عدد الدقائق.
+3. شاهد المؤقّت.
